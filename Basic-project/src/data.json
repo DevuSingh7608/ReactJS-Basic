@@ -1,0 +1,12 @@
+[
+  { "name": "Amit Sharma", "age": 25, "address": "Delhi, India" },
+  { "name": "Riya Verma", "age": 22, "address": "Jaipur, Rajasthan" },
+  { "name": "Rahul Singh", "age": 28, "address": "Lucknow, Uttar Pradesh" },
+  { "name": "Neha Gupta", "age": 24, "address": "Bhopal, Madhya Pradesh" },
+  { "name": "Karan Mehta", "age": 30, "address": "Ahmedabad, Gujarat" },
+  { "name": "Pooja Patel", "age": 26, "address": "Surat, Gujarat" },
+  { "name": "Vikas Yadav", "age": 29, "address": "Gurgaon, Haryana" },
+  { "name": "Anjali Mishra", "age": 23, "address": "Prayagraj, Uttar Pradesh" },
+  { "name": "Sandeep Kumar", "age": 31, "address": "Patna, Bihar" },
+  { "name": "Sneha Roy", "age": 27, "address": "Kolkata, West Bengal" }
+]
